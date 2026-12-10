@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.preetilata555_ctrl.twa",
+        "sha256_cert_fingerprints": ["5B:0F:60:52:7C:F8:3C:2C:7D:AA:A4:77:74:00:8B:A7:43:58:A8:3A:9D:8D:B8:A1:C5:EA:5D:99:CC:FA:E4:5E"]
+      }
+    }]
